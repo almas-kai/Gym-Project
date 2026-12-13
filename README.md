@@ -272,3 +272,5 @@ This project targets **iOS (15+) and Android (5.0 / API 21+) only**. Windows and
 - Xcode: https://developer.apple.com/xcode/
 - Android Studio / SDK downloads: https://developer.android.com/studio
 - Claude Code in VS Code: https://docs.claude.com/en/docs/claude-code/ide-integrations
+
+<!-- Test PR: verifying contribution workflow -->
