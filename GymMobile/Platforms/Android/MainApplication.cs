@@ -4,9 +4,9 @@ using Android.Runtime;
 namespace GymMobile;
 
 [Application]
-public class MainApplication : MauiApplication
+internal class MainApplication : MauiApplication
 {
-    public MainApplication(IntPtr handle, JniHandleOwnership ownership)
+    internal MainApplication(IntPtr handle, JniHandleOwnership ownership)
         : base(handle, ownership)
     {
     }

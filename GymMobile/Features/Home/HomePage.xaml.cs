@@ -1,9 +1,10 @@
 namespace GymMobile.Features.Home;
 
-public partial class HomePage : ContentPage
+internal partial class HomePage : ContentPage
 {
-    public HomePage()
+    public HomePage(HomeViewModel homeViewModel)
     {
         InitializeComponent();
+        BindingContext = homeViewModel;
     }
 }

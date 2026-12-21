@@ -1,13 +1,17 @@
-﻿using Microsoft.Extensions.Logging;
+﻿using GymMobile.Features.Home;
+
+using Microsoft.Extensions.Logging;
 
 namespace GymMobile;
 
-public static class MauiProgram
+internal static class MauiProgram
 {
-    public static MauiApp CreateMauiApp()
+    internal static MauiApp CreateMauiApp()
     {
         var builder = MauiApp.CreateBuilder();
         builder.UseMauiApp<App>();
+
+        builder.Services.AddTransient<HomeViewModel>();
 
 #if DEBUG
         builder.Logging.AddDebug();

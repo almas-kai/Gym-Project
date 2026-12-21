@@ -1,14 +1,12 @@
-<?xml version="1.0" encoding="UTF-8" ?>
 <Shell
-    x:Class="GymMobile.AppShell"
-    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-    xmlns:home="clr-namespace:GymMobile.Features.Home"
-    Title="GymMobile">
+  x:Class="GymMobile.AppShell"
+  x:ClassModifier="internal"
+  Shell.NavBarIsVisible="False"
+  Title="GymMobile">
 
-    <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate home:HomePage}"
-        Route="Home" />
+  <ShellContent
+    Title="Home"
+    ContentTemplate="{DataTemplate HomePage}"
+    Route="Home"/>
 
 </Shell>

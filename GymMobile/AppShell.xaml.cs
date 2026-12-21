@@ -1,6 +1,6 @@
 ﻿namespace GymMobile;
 
-public partial class AppShell : Shell
+internal partial class AppShell : Shell
 {
     public AppShell()
     {
