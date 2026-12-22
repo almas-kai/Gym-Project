@@ -11,6 +11,16 @@ internal static class MauiProgram
         var builder = MauiApp.CreateBuilder();
         builder.UseMauiApp<App>();
 
+        builder.ConfigureFonts((fc) =>
+        {
+            fc.AddFont("SpaceGrotesk-Bold.ttf", "SpaceGroteskBold");
+
+            fc.AddFont("Inter_18pt-Regular.ttf", "Inter18ptRegular");
+            fc.AddFont("Inter_18pt-Medium.ttf", "Inter18ptMedium");
+            fc.AddFont("Inter_18pt-SemiBold.ttf", "Inter18ptSemiBold");
+            fc.AddFont("Inter_18pt-Bold.ttf", "Inter18ptBold");
+        });
+
         builder.Services.AddTransient<HomeViewModel>();
 
 #if DEBUG
